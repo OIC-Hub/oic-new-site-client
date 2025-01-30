@@ -11,7 +11,6 @@ const Navbar = () => {
   return (
     <nav className="fixed top-0 left-0 w-full bg-white text-[#4b1150] bg-opacity-90 shadow-md z-50">
       <div className="container mx-auto px-5 py-4 flex justify-between items-center">
-        {/* Logo */}
         <div className="flex flex-row">
           <span className="text-xl font-bold text-[#4b1150] tracking-wide">
             OIC HUB
@@ -19,7 +18,6 @@ const Navbar = () => {
           <Image src={Logo} alt="OIC Logo" className="w-10 h-10" />
         </div>
 
-        {/* Desktop Menu */}
         <ul className="hidden md:flex gap-8 text-white font-medium">
           {["Home", "About", "Courses", "Projects", "Contact"].map((item) => (
             <li key={item} className="hover:text-orange-700 transition-all">
@@ -28,14 +26,12 @@ const Navbar = () => {
           ))}
         </ul>
 
-        {/* CTA Button (Desktop) */}
         <a
           href="#get-started"
           className="hidden md:block px-5 py-2 bg-orange-500 hover:bg-white hover:text-orange-700 text-white rounded-lg transition-all"
         >
           Get Started
         </a>
-        {/* Mobile Menu Button */}
         <button
           className="md:hidden text-white text-2xl"
           onClick={() => setMenuOpen(!menuOpen)}
@@ -44,7 +40,6 @@ const Navbar = () => {
         </button>
       </div>
 
-      {/* Mobile Menu */}
       {menuOpen && (
         <motion.div
           initial={{ opacity: 0, y: -20 }}
