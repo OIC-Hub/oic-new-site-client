@@ -4,17 +4,15 @@ import { FiMenu, FiX } from "react-icons/fi";
 import { motion } from "framer-motion";
 import Logo from "@/public/logo/logo.png";
 import Image from "next/image";
-
 const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
-
   return (
     <nav className="fixed top-0 left-0 w-full bg-white text-[#4b1150] bg-opacity-90 shadow-md z-50">
       <div className="container mx-auto px-5 py-4 flex justify-between items-center">
         <div className="flex flex-row">
-          <span className="text-xl font-bold text-[#4b1150] tracking-wide">
+          {/* <span className="text-xl font-bold text-[#4b1150] tracking-wide">
             OIC HUB
-          </span>
+          </span> */}
           <Image src={Logo} alt="OIC Logo" className="w-10 h-10" />
         </div>
 
