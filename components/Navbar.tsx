@@ -33,7 +33,7 @@ const Navbar = () => {
           Get Started
         </a>
         <button
-          className="md:hidden text-white text-2xl"
+          className="md:hidden text-orange-500 text-2xl"
           onClick={() => setMenuOpen(!menuOpen)}
         >
           {menuOpen ? <FiX /> : <FiMenu />}
