@@ -1,7 +1,6 @@
 "use client";
 import Logo from "@/public/logo/logo.png";
 import Image from "next/image";
-
 const Navbar = () => {
   return (
     <nav className="fixed top-0 left-0 w-full bg-white text-[#231a81] bg-opacity-90 shadow-md z-50">
