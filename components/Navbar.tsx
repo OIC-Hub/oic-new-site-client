@@ -25,7 +25,6 @@ const Navbar = () => {
         </a>
       </div>
 
-      {/* Always visible menu on small screens */}
       <div className="block md:hidden bg-white bg-opacity-90 shadow-lg">
         <ul className="grid grid-cols-3 gap-4 py-6 px-4 text-center text-orange-700 text-lg">
           {["Home", "About", "Courses"].map((item) => (
