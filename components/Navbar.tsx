@@ -1,54 +1,185 @@
 "use client";
-import Logo from "@/public/logo/logo.png";
+import { useState } from "react";
+import Link from "next/link";
+import { FiMenu, FiX } from "react-icons/fi";
 import Image from "next/image";
-const Navbar = () => {
+import Logo from '@/public/logo/logo.png'
+
+const Navbar: React.FC = () => {
+  const [menuOpen, setMenuOpen] = useState<boolean>(false);
+  const [dropdown, setDropdown] = useState<string | null>(null);
+
+  const toggleDropdown = (menu: string) => {
+    setDropdown(dropdown === menu ? null : menu);
+  };
+
   return (
-    <nav className="fixed top-0 left-0 w-full bg-white text-[#231a81] bg-opacity-90 shadow-md z-50">
+    <nav className="bg-white shadow-md w-full fixed top-0 left-0 z-50">
       <div className="container mx-auto px-5 py-4 flex justify-between items-center">
-        <div className="flex flex-row ">
-          <Image src={Logo} alt="OIC Logo" className="w-10 h-10" />
-        </div>
-        <ul className="hidden md:flex gap-8 text-white font-medium">
-          {["Home", "About", "Courses", "Projects", "Contact"].map((item) => (
-            <li key={item} className="hover:text-orange-700 transition-all">
-              <a href={`#${item.toLowerCase()}`} className="text-[#231a81]">
-                {item}
-              </a>
-            </li>
-          ))}
+        <Link href="/" className="text-2xl font-bold">
+          <Image src={Logo} alt="OIC HUB" className="w-10 h-10" />
+        </Link>
+
+        <ul className="hidden md:flex gap-6 text-[#3527b1] font-medium items-center">
+          <li className="hover:text-orange-500">
+            <Link href="/">Home</Link>
+          </li>
+          <li className="hover:text-orange-500">
+            <Link href="/about">About</Link>
+          </li>
+
+          <li className="relative group">
+            <button className="hover:text-orange-500">Courses</button>
+            <ul className="absolute hidden group-hover:block bg-white shadow-lg w-64 mt-2 rounded-lg">
+              {[
+                "Frontend Development",
+                "Backend Development",
+                "Fullstack Web Development",
+                "Data Science",
+                "AI/ML",
+                "Data Analysis",
+                "UI/UX Design",
+                "Graphics Design",
+                "National Diploma in Software Engineering",
+                "Cloud Computing",
+                "Children Coding Camp",
+              ].map((course) => (
+                <li key={course} className="px-4 py-2 hover:bg-gray-200 hover:text-orange-500">
+                  <Link
+                    href={`/courses/${course.toLowerCase().replace(/ /g, "-")}`}
+                  >
+                    {course}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </li>
+
+          <li className="relative group">
+            <button className="hover:text-orange-500">Our Services</button>
+            <ul className="absolute hidden group-hover:block bg-white shadow-lg w-48 mt-2 rounded-lg">
+              {["Coding School", "IT Consulting", " Software Development"].map(
+                (service) => (
+                  <li key={service} className="px-4 py-2 hover:bg-gray-200 hover:text-orange-500">
+                    <Link
+                      href={`/services/${service
+                        .toLowerCase()
+                        .replace(/ /g, "-")}`}
+                    >
+                      {service}
+                    </Link>
+                  </li>
+                )
+              )}
+            </ul>
+          </li>
+
+          <li>
+            <Link href="/hire-us" className="hover:text-orange-500">
+              Hiring Us
+            </Link>
+          </li>
+          <li>
+            <Link href="/contact-us" className="hover:text-orange-500">
+              Contact Us
+            </Link>
+          </li>
+          <li>
+            <Link href="/career" className="hover:text-orange-500">
+              Career
+            </Link>
+          </li>
         </ul>
-        <a
-          href="#get-started"
-          className="hidden md:block px-5 py-2 bg-orange-500 hover:bg-white hover:text-orange-700 text-white rounded-lg transition-all"
+
+        <button
+          className="md:hidden text-2xl text-[#3527b1]"
+          onClick={() => setMenuOpen(!menuOpen)}
         >
-          Get Started
-        </a>
+          {menuOpen ? <FiX /> : <FiMenu />}
+        </button>
       </div>
 
-      <div className="block md:hidden bg-white bg-opacity-90 shadow-lg">
-        <ul className="grid grid-cols-3 gap-4 py-6 px-4 text-center text-orange-700 text-lg">
-          {["Home", "About", "Courses"].map((item) => (
-            <li key={item}>
-              <a href={`#${item.toLowerCase()}`} className="hover:text-orange-500">
-                {item}
-              </a>
+      {menuOpen && (
+        <div className="md:hidden bg-white w-full shadow-lg">
+          <ul className="flex flex-col text-center text-[#3527b1] font-medium">
+            <li className="py-3 border-b hover:text-orange-500">
+              <Link href="/">Home</Link>
             </li>
-          ))}
-          {["Projects", "Contact", "Blog"].map((item) => (
-            <li key={item} className="">
-              <a href={`#${item.toLowerCase()}`} className="hover:text-orange-500">
-                {item}
-              </a>
+            <li className="py-3 border-b hover:text-orange-500">
+              <Link href="/about">About</Link>
             </li>
-          ))}
-          <a
-            href="#get-started"
-            className="col-span-3 px-5 py-2 bg-orange-700 hover:bg-orange-500 text-white rounded-lg mx-auto w-40 transition-all"
-          >
-            Get Started
-          </a>
-        </ul>
-      </div>
+
+            <li
+              className="py-3 border-b"
+              onClick={() => toggleDropdown("courses")}
+            >
+              Courses {dropdown === "courses" ? "▲" : "▼"}
+              {dropdown === "courses" && (
+                <ul className="bg-gray-100">
+                  {[
+                    "Frontend Development",
+                    "Backend Development",
+                    "Fullstack Web Development",
+                    "Data Science",
+                    "AI/ML",
+                    "Data Analysis",
+                    "UI/UX Design",
+                    "Graphics Design",
+                    "National Diploma in Software Engineering",
+                    "Cloud Computing",
+                    "Children Coding Camp",
+                  ].map((course) => (
+                    <li key={course} className="py-2">
+                      <Link
+                        href={`/courses/${course
+                          .toLowerCase()
+                          .replace(/ /g, "-")}`}
+                      >
+                        {course}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </li>
+
+            <li
+              className="py-3 border-b"
+              onClick={() => toggleDropdown("services")}
+            >
+              Our Services {dropdown === "services" ? "▲" : "▼"}
+              {dropdown === "services" && (
+                <ul className="bg-gray-100">
+                  {[
+                    "Coding School",
+                    "IT Consulting and Software Development",
+                  ].map((service) => (
+                    <li key={service} className="py-2">
+                      <Link
+                        href={`/services/${service
+                          .toLowerCase()
+                          .replace(/ /g, "-")}`}
+                      >
+                        {service}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </li>
+
+            <li className="py-3 border-b hover:text-orange-500">
+              <Link href="/hiring-us">Hiring Us</Link>
+            </li>
+            <li className="py-3 border-b hover:text-orange-500">
+              <Link href="/contact-us">Contact Us</Link>
+            </li>
+            <li className="py-3 border-b hover:text-orange-500">
+              <Link href="/career">Career</Link>
+            </li>
+          </ul>
+        </div>
+      )}
     </nav>
   );
 };

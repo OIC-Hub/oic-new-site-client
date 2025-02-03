@@ -1,11 +1,16 @@
-import React from 'react'
+import AboutUs from "@/components/AboutUs";
+import Faq from "@/components/Faq";
+import Welcome from "@/components/Welcome";
+import React from "react";
 
 const page = () => {
   return (
     <>
-     <h1>About page.</h1>
+      <AboutUs />
+      <Welcome />
+      <Faq />
     </>
-  )
-}
+  );
+};
 
-export default page
+export default page;
