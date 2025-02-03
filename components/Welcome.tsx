@@ -33,7 +33,7 @@ const Welcome: React.FC = () => {
       title: "Our Vision",
       description: `To be the leading tech hub in Africa and beyond, producing world-class software 
       engineers, developers, and IT professionals while driving business growth through technology.`,
-      bgColor: "bg-blue-600 text-white",
+      bgColor: "bg-[#3527b1] text-white",
     },
   ];
 
