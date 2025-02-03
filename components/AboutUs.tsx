@@ -3,7 +3,7 @@ import AboutImage from "@/public/images/banners/oichubabout.jpg";
 
 const AboutUs = () => {
   return (
-    <section className="bg-gray-100 py-16 px-6 md:px-12 lg:px-24 my-10">
+    <section className="bg-gray-100 py-16 px-6 md:px-12 lg:px-24 mt-10">
       <div className="container mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
         <div className="relative">
           <Image
