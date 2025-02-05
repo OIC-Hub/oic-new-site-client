@@ -1,11 +1,12 @@
-import React from "react";
+'use client'
+import React, { useState } from "react";
 
 const Faq = () => {
   const faqs = [
     {
-      question: "Can I learn from OIC as a working class prospective student?",
+      question: "Can I learn from OIC as a working-class prospective student?",
       answer:
-        "Yes, you can enroll for any of our courses we have flexible schedule of morning and evening classes",
+        "Yes, you can enroll in any of our courses. We have a flexible schedule with both morning and evening classes.",
     },
     {
       question: "What courses do you offer at OIC Hub?",
@@ -15,7 +16,7 @@ const Faq = () => {
     {
       question: "How can I enroll in a course?",
       answer:
-        "You can enroll by visiting our website and filling out the registration form or by visiting our physical location at Osogbo or UK.",
+        "You can enroll by visiting our website and filling out the registration form or by visiting our physical location in Osogbo, Nigeria, or Luton, UK.",
     },
     {
       question: "Do you offer certificates after training?",
@@ -28,28 +29,53 @@ const Faq = () => {
         "We offer both online and physical training to accommodate students from different locations.",
     },
     {
-      question: "Is there hostel accomodation?",
+      question: "Is there hostel accommodation?",
       answer:
-        "We have affordable and conducive hostel accomodation for students.",
+        "Yes, we provide affordable and conducive hostel accommodation for students.",
     },
   ];
 
+  const [openIndex, setOpenIndex] = useState<number | null>(null);
+
+  const toggleAccordion = (index: number) => {
+    setOpenIndex(openIndex === index ? null : index);
+  };
+
   return (
-    <section className="p-6">
-      <h1 className="text-3xl font-bold text-center mb-6">
-        Frequently Asked Questions
-      </h1>
-      {faqs.map((faq, index) => (
-        <div key={index} className="collapse collapse-arrow bg-base-200 mb-3">
-          <input type="radio" name="faq-accordion" />
-          <div className="collapse-title text-xl font-medium">
-            {faq.question}
+    <section className="py-16 px-5 bg-gray-50">
+      <div className="text-center mb-12">
+        <h1 className="text-4xl font-bold text-transparent bg-clip-text bg-black ">
+          Frequently Asked Questions
+        </h1>
+        <p className="text-black mt-4 max-w-2xl mx-auto">
+          Get answers to the most commonly asked questions about OIC Hub.
+        </p>
+      </div>
+      <div className="max-w-4xl mx-auto space-y-4">
+        {faqs.map((faq, index) => (
+          <div
+            key={index}
+            className="border border-gray-200 rounded-lg shadow-lg overflow-hidden"
+          >
+            <button
+              onClick={() => toggleAccordion(index)}
+              className="w-full text-left px-6 py-4 flex justify-between items-center bg-white focus:outline-none"
+            >
+              <h2 className="text-lg font-bold text-black">
+                {faq.question}
+              </h2>
+              <span className="text-black text-2xl">
+                {openIndex === index ? "-" : "+"}
+              </span>
+            </button>
+            {openIndex === index && (
+              <div className="px-6 py-4 bg-gray-50 text-gray-700">
+                {faq.answer}
+              </div>
+            )}
           </div>
-          <div className="collapse-content">
-            <p>{faq.answer}</p>
-          </div>
-        </div>
-      ))}
+        ))}
+      </div>
     </section>
   );
 };

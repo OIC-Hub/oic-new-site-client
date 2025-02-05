@@ -15,19 +15,19 @@ const AboutUs = () => {
           <div className="absolute inset-0 bg-[#3527b1] opacity-20 rounded-2xl group-hover:opacity-0 transition-opacity duration-300"></div>
         </div>
         <div>
-          <h2 className="text-3xl md:text-4xl font-extrabold text-[#261e7d] mb-6 leading-tight tracking-tight">
+          <h2 className="text-3xl md:text-4xl font-extrabold text-black mb-6 leading-tight tracking-tight">
             At OIC Hub, We Empower You with Cutting-Edge IT Training & Software
             Solutions
           </h2>
           <div className="space-y-4 mb-6">
-            <p className="text-gray-600 leading-relaxed font-medium">
+            <p className="text-black leading-relaxed font-medium">
               OIC Hub is a top IT consulting and software development company,
               offering the best coding school in Osogbo, Osun State, Nigeria,
               with an additional presence in Luton, UK. We provide businesses
               and individuals with high-quality software development and web
               design solutions.
             </p>
-            <p className="text-gray-600 leading-relaxed font-medium">
+            <p className="text-black leading-relaxed font-medium">
               Our IT coding school equips students with highly sought-after
               skills, including frontend and backend web development, full-stack
               development, mobile app development, data analysis, desktop
@@ -35,7 +35,7 @@ const AboutUs = () => {
               engineering. We also introduce young learners to programming
               through our engaging Children's Coding Camp.
             </p>
-            <p className="text-gray-600 leading-relaxed font-medium">
+            <p className="text-black leading-relaxed font-medium">
               For those interested in non-coding tech skills, we provide
               training in UI/UX design, digital marketing, and web design
               without coding. Whether you're a business in need of top-tier

@@ -3,7 +3,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { FiMenu, FiX } from "react-icons/fi";
 import Image from "next/image";
-import Logo from '@/public/logo/logo.png'
+import Logo from "@/public/logo/logo.png";
 
 const Navbar: React.FC = () => {
   const [menuOpen, setMenuOpen] = useState<boolean>(false);
@@ -14,13 +14,13 @@ const Navbar: React.FC = () => {
   };
 
   return (
-    <nav className="bg-white shadow-md w-full fixed top-0 left-0 z-50">
+    <nav className="bg-white shadow-md w-full fixed top-0 left-0 z-50 text-black">
       <div className="container mx-auto px-5 py-4 flex justify-between items-center">
         <Link href="/" className="text-2xl font-bold">
           <Image src={Logo} alt="OIC HUB" className="w-10 h-10" />
         </Link>
 
-        <ul className="hidden md:flex gap-6 text-[#3527b1] font-medium items-center">
+        <ul className="hidden md:flex gap-6 font-medium items-center">
           <li className="hover:text-orange-500">
             <Link href="/">Home</Link>
           </li>
@@ -29,8 +29,8 @@ const Navbar: React.FC = () => {
           </li>
 
           <li className="relative group">
-            <button className="hover:text-orange-500">Courses</button>
-            <ul className="absolute hidden group-hover:block bg-white shadow-lg w-64 mt-2 rounded-lg">
+            <button className="hover:text-orange-500 px-4 py-2">Courses</button>
+            <ul className="absolute left-0 top-full bg-white shadow-lg min-w-max w-64 mt-1 rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 ease-in-out z-50 pt-2">
               {[
                 "Frontend Development",
                 "Backend Development",
@@ -44,7 +44,10 @@ const Navbar: React.FC = () => {
                 "Cloud Computing",
                 "Children Coding Camp",
               ].map((course) => (
-                <li key={course} className="px-4 py-2 hover:bg-gray-200 hover:text-orange-500">
+                <li
+                  key={course}
+                  className="px-4 py-3 hover:bg-gray-200 hover:text-orange-500"
+                >
                   <Link
                     href={`/courses/${course.toLowerCase().replace(/ /g, "-")}`}
                   >
@@ -54,13 +57,17 @@ const Navbar: React.FC = () => {
               ))}
             </ul>
           </li>
-
           <li className="relative group">
-            <button className="hover:text-orange-500">Our Services</button>
-            <ul className="absolute hidden group-hover:block bg-white shadow-lg w-48 mt-2 rounded-lg">
-              {["Coding School", "IT Consulting", " Software Development"].map(
+            <button className="hover:text-orange-500 px-4 py-2">
+              Our Services
+            </button>
+            <ul className="absolute left-0 top-full bg-white shadow-lg min-w-max w-48 mt-1 rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 ease-in-out z-50 pt-2">
+              {["Coding School", "IT Consulting", "Software Development"].map(
                 (service) => (
-                  <li key={service} className="px-4 py-2 hover:bg-gray-200 hover:text-orange-500">
+                  <li
+                    key={service}
+                    className="px-4 py-3 hover:bg-gray-200 hover:text-orange-500"
+                  >
                     <Link
                       href={`/services/${service
                         .toLowerCase()
@@ -73,10 +80,9 @@ const Navbar: React.FC = () => {
               )}
             </ul>
           </li>
-
           <li>
             <Link href="/hire-us" className="hover:text-orange-500">
-              Hiring Us
+              Hire Us
             </Link>
           </li>
           <li>
@@ -92,7 +98,7 @@ const Navbar: React.FC = () => {
         </ul>
 
         <button
-          className="md:hidden text-2xl text-[#3527b1]"
+          className="md:hidden text-2xl"
           onClick={() => setMenuOpen(!menuOpen)}
         >
           {menuOpen ? <FiX /> : <FiMenu />}
@@ -101,7 +107,7 @@ const Navbar: React.FC = () => {
 
       {menuOpen && (
         <div className="md:hidden bg-white w-full shadow-lg">
-          <ul className="flex flex-col text-center text-[#3527b1] font-medium">
+          <ul className="flex flex-col text-center font-medium">
             <li className="py-3 border-b hover:text-orange-500">
               <Link href="/">Home</Link>
             </li>
@@ -152,7 +158,8 @@ const Navbar: React.FC = () => {
                 <ul className="bg-gray-100">
                   {[
                     "Coding School",
-                    "IT Consulting and Software Development",
+                    "IT Consulting",
+                    "Software Development",
                   ].map((service) => (
                     <li key={service} className="py-2">
                       <Link
@@ -169,7 +176,7 @@ const Navbar: React.FC = () => {
             </li>
 
             <li className="py-3 border-b hover:text-orange-500">
-              <Link href="/hiring-us">Hiring Us</Link>
+              <Link href="/hire-us">Hire Us</Link>
             </li>
             <li className="py-3 border-b hover:text-orange-500">
               <Link href="/contact-us">Contact Us</Link>
