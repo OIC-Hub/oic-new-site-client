@@ -11,7 +11,7 @@ const Navbar: React.FC = () => {
           <Image src={Logo} alt="OIC HUB" className="w-10 h-10" />
         </Link>
 
-        <ul className="flex flex-wrap gap-8 font-medium items-center">
+        <ul className="flex flex-wrap gap-4 place-content-center font-medium items-center">
           <li className="hover:text-orange-500 ml-4 md:ml-0">
             <Link href="/">Home</Link>
           </li>

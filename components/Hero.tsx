@@ -5,7 +5,7 @@ import Link from "next/link";
 
 const Hero = () => {
   return (
-    <div className="relative w-full h-[400px] md:h-[500px] mt-48 md:mt-0">
+    <div className="relative w-full h-[400px] md:h-[500px] mt-36 md:mt-0">
       <Image
         src={HeroImage}
         alt="Hero Image"
