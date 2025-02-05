@@ -15,7 +15,7 @@ const Welcome: React.FC = () => {
   return (
     <section className="py-16 px-5 bg-gray-100">
       <div className="text-center mb-12">
-        <h1 className="text-4xl font-bold text-gray-800 mb-4">
+        <h1 className="text-5xl  font-bold text-gray-800 mb-4">
           Welcome to OIC Hub
         </h1>
         <p className="text-lg text-gray-600 max-w-2xl mx-auto">
