@@ -7,7 +7,8 @@ import Image from "next/image";
 const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
   return (
-    <nav className="fixed top-0 left-0 w-full bg-white text-[#4b1150] bg-opacity-90 shadow-md z-50">
+    <nav 
+      className="fixed top-0 left-0 w-full bg-white shadow-lg text-[#4b1150] z-50">
       <div className="container mx-auto px-5 py-4 flex justify-between items-center">
         <div className="flex flex-row">
           {/* <span className="text-xl font-bold text-[#4b1150] tracking-wide">
