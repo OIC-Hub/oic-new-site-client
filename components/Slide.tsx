@@ -114,7 +114,7 @@ const Slide = () => {
                     </div>
                     <button
                         className="absolute z-20 left-0 top-1/2 md:top-1/3 lg:top-1/2 transform h-fit opacity-90 cursor-pointer 
-                        rounded-xl hover:bg-[#1a222f] mx-1 -mt-[10px] -translate-y-1/2 bg-white
+                        rounded-xl hover:bg-[#07294D] mx-1 -mt-[10px] -translate-y-1/2 bg-white
                         text-white p-2 group hidden md:block lg:block"
                         onClick={prevSlide}
                     >
@@ -122,7 +122,7 @@ const Slide = () => {
                     </button>
                     <button
                         className="absolute z-20 right-0 top-1/2 md:top-1/3 lg:top-1/2 transform h-fit opacity-90 cursor-pointer 
-                        rounded-xl hover:bg-[#1a222f] mx-1 -mt-[10px] -translate-y-1/2 bg-white
+                        rounded-xl hover:bg-[#07294D] mx-1 -mt-[10px] -translate-y-1/2 bg-white
                         text-white p-2 group hidden md:block lg:block"
                         onClick={nextSlide}
                     >
