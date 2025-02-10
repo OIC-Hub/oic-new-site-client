@@ -40,7 +40,7 @@ const Officials = () => {
           {directors.map((director, index) => (
             <div
               key={index}
-              className="bg-white shadow-lg rounded-lg p-6 flex flex-col items-center text-center transition-all duration-300 transform hover:scale-105 hover:shadow-teal-500/50"
+              className="bg-white shadow-lg rounded-lg p-6 flex flex-col items-center text-center transition-all duration-300 transform hover:scale-105 hover:shadow-orange-500/50"
             >
               <Image
                 src={director.image}
@@ -66,7 +66,7 @@ const Officials = () => {
                     href={url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-gray-700 text-xl transition-transform transform hover:scale-110 hover:text-teal-500"
+                    className="text-gray-700 text-xl transition-transform transform hover:scale-110 hover:text-orange-500"
                   >
                     {platform === "linkedin" && <FiLinkedin />}
                     {platform === "twitter" && <FiTwitter />}
