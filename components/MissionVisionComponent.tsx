@@ -3,8 +3,8 @@ import { FaEye, FaLeanpub, FaMillSign } from "react-icons/fa6";
 
 const MissionVisionComponent = () => {
   return (
-    <div className="bg-gray-100 py-12">
-      <div className="container mx-auto flex flex-col md:flex-row justify-center gap-8 px-6">
+    <div className="bg-gray-100 py-10 px-10">
+      <div className="container mx-auto flex flex-col md:flex-row justify-center gap-8">
         <div className="relative shadow-lg rounded-lg bg-white p-8 w-full md:w-1/3 hover:scale-105 transition-transform duration-300">
           <div className="absolute -top-6 -left-6 bg-orange-500 w-16 h-16 rounded-tr-lg"></div>
           <div className="relative z-10">

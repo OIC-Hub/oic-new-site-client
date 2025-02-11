@@ -13,16 +13,16 @@ const Welcome: React.FC = () => {
   ];
 
   return (
-    <section className="py-16 px-5 bg-gray-100">
+    <section className="py-16 px-10 bg-gray-100">
       <div className="text-center mb-12">
-        <h1 className="text-5xl  font-bold text-gray-800 mb-4">
+        <h1 className="text-4xl  font-bold text-gray-800 mb-4">
           Welcome to OIC Hub
         </h1>
         <p className="text-lg text-gray-600 max-w-2xl mx-auto">
           Empowering the next generation of tech innovators.
         </p>
       </div>
-      <div className="flex flex-col md:flex-row gap-8 max-w-6xl mx-auto">
+      <div className="flex flex-col md:flex-row gap-8 max-w-7xl mx-auto">
         {data.map((item, index) => (
           <div
             key={index}

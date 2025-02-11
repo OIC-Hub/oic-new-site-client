@@ -1,11 +1,12 @@
 import React from "react";
 import { FiLinkedin, FiTwitter, FiGithub } from "react-icons/fi";
+import MariamPics from "@/public/images/teams/mariamProfilePicture.jpeg";
 import Image from "next/image";
 
 const Officials = () => {
   const directors = [
     {
-      image: "/images/directors/director1.jpg", 
+      image: "https://dummyjson.com/image/150",
       name: "Mr. Sunday Omolewu Opeyemi",
       position: "Executive Director",
       description:
@@ -17,7 +18,7 @@ const Officials = () => {
       },
     },
     {
-      image: "/images/directors/director2.jpg", 
+      image: "https://dummyjson.com/image/150",
       name: "Mrs. Omolewu",
       position: "Managing Director",
       description:
@@ -31,7 +32,7 @@ const Officials = () => {
   ];
   return (
     <>
-      <div className="p-10 bg-gray-200 text-black min-h-screen">
+      <div className="p-10 bg-gray-200 text-black ">
         <h1 className="text-4xl font-bold text-center text-gray-900 mb-10">
           Meet Our Administrators
         </h1>
@@ -47,7 +48,7 @@ const Officials = () => {
                 alt={director.name}
                 width={150}
                 height={150}
-                className="w-36 h-36 rounded-full mb-4 object-cover border-4 border-orange-600 dark:border-orange-600 shadow-md"
+                className="w-36 h-36 rounded-full mb-4 object-cover border p-1 border-orange-600 dark:border-orange-600 shadow-md"
               />
               <h2 className="text-xl font-semibold text-gray-900">
                 {director.name}

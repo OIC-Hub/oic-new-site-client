@@ -3,7 +3,7 @@ import AboutImage from "@/public/images/banners/oichubabout.jpg";
 
 const AboutUs = () => {
   return (
-    <section className="bg-gradient-to-br from-gray-50 to-gray-100 py-16 px-6 md:px-12 lg:px-24">
+    <section className="bg-gradient-to-br from-gray-50 to-gray-100 py-10 px-10">
       <div className="container mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
         <div className="relative group">
           <Image
@@ -15,12 +15,12 @@ const AboutUs = () => {
           <div className="absolute inset-0 bg-[#3527b1] opacity-20 rounded-2xl group-hover:opacity-0 transition-opacity duration-300"></div>
         </div>
         <div>
-          <h2 className="text-3xl md:text-4xl font-extrabold text-black mb-6 leading-tight tracking-tight">
+          <h2 className="text-3xl md:text-3xl font-bold text-black mb-6 leading-tight tracking-tight">
             At OIC Hub, We Empower You with Cutting-Edge IT Training & Software
             Solutions
           </h2>
           <div className="space-y-4 mb-6">
-            <p className="text-black leading-relaxed font-medium">
+            <p className="text-black leading-relaxed font-medium justify-normal">
               OIC Hub is a top IT consulting and software development company,
               offering the best coding school in Osogbo, Osun State, Nigeria,
               with an additional presence in Luton, UK. We provide businesses

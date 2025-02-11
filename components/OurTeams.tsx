@@ -6,7 +6,7 @@ import Image from "next/image";
 const OurTeams = () => {
   const data = [
     {
-      image: "https://via.placeholder.com/150",
+      image: "https://dummyjson.com/image/150",
       name: "Adesanmi PraiseGod Adedayo",
       stack: "Data Scientist",
       description:
@@ -22,7 +22,7 @@ const OurTeams = () => {
       socialLink: "https://www.linkedin.com/in/mariam-adesina-temitope",
     },
     {
-      image: "https://via.placeholder.com/150",
+      image: "https://dummyjson.com/image/150",
       name: "Adefokun Israel Adeoluwa",
       stack: "Blockchain Developer",
       description:
@@ -30,7 +30,7 @@ const OurTeams = () => {
       socialLink: "https://linkedin.com",
     },
     {
-      image: "https://via.placeholder.com/150",
+      image: "https://dummyjson.com/image/150",
       name: "Ademola Lukman Olamide",
       stack: "Fullstack Developer",
       description:
@@ -40,7 +40,7 @@ const OurTeams = () => {
   ];
 
   return (
-    <div className="p-6 bg-white">
+    <div className="px-10 py-6 bg-white">
       <h1 className="text-3xl font-bold text-gray-900 text-center mb-8">
         Meet Our Team
       </h1>

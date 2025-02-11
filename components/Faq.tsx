@@ -42,7 +42,7 @@ const Faq = () => {
   };
 
   return (
-    <section className="py-16 px-5 bg-gray-50">
+    <section className="py-10 px-10 bg-gray-50">
       <div className="text-center mb-12">
         <h1 className="text-4xl font-bold text-transparent bg-clip-text bg-black ">
           Frequently Asked Questions
@@ -51,7 +51,7 @@ const Faq = () => {
           Get answers to the most commonly asked questions about OIC Hub.
         </p>
       </div>
-      <div className="max-w-4xl mx-auto space-y-4">
+      <div className="max-w-7xl mx-auto space-y-4">
         {faqs.map((faq, index) => (
           <div
             key={index}
