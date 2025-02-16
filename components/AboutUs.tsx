@@ -3,16 +3,15 @@ import AboutImage from "@/public/images/banners/oichubabout.jpg";
 
 const AboutUs = () => {
   return (
-    <section className="bg-gradient-to-br from-gray-50 to-gray-100 py-16 px-6 md:px-12 lg:px-24">
-      <div className="container mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-        <div className="relative group">
+      <section className="container py-16 px-6 md:px-12 lg:px-24 bg-gradient-to-br  from-gray-50 to-gray-100 mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <div className="group">
           <Image
             src={AboutImage}
             alt="OIC Hub Coding School"
             className="rounded-2xl shadow-2xl w-full h-auto transition-transform duration-300 group-hover:scale-105"
             priority
           />
-          <div className="absolute inset-0 bg-[#3527b1] opacity-20 rounded-2xl group-hover:opacity-0 transition-opacity duration-300"></div>
+          <div className="inset-0 bg-[#3527b1] opacity-20 rounded-2xl group-hover:opacity-0 transition-opacity duration-300"></div>
         </div>
         <div>
           <h2 className="text-3xl md:text-4xl font-extrabold text-black mb-6 leading-tight tracking-tight">
@@ -56,8 +55,7 @@ const AboutUs = () => {
             Get in Touch
           </a>
         </div>
-      </div>
-    </section>
+      </section>
   );
 };
 
