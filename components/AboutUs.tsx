@@ -3,6 +3,7 @@ import AboutImage from "@/public/images/banners/oichubabout.jpg";
 
 const AboutUs = () => {
   return (
+    <>
     <section className="bg-gradient-to-br from-gray-50 to-gray-100 py-10 px-10">
       <div className="container mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
         <div className="relative group">
@@ -12,7 +13,7 @@ const AboutUs = () => {
             className="rounded-2xl shadow-2xl w-full h-auto transition-transform duration-300 group-hover:scale-105"
             priority
           />
-          <div className="absolute inset-0 bg-[#3527b1] opacity-20 rounded-2xl group-hover:opacity-0 transition-opacity duration-300"></div>
+          <div className="inset-0 bg-[#3527b1] opacity-20 rounded-2xl group-hover:opacity-0 transition-opacity duration-300"></div>
         </div>
         <div>
           <h2 className="text-3xl md:text-3xl font-bold text-black mb-6 leading-tight tracking-tight">
@@ -56,8 +57,9 @@ const AboutUs = () => {
             Get in Touch
           </a>
         </div>
-      </div>
-    </section>
+        </div>
+      </section>
+      </>
   );
 };
 
