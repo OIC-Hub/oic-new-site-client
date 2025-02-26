@@ -14,7 +14,7 @@ export default function CourseDetail({ params }: { params: { id: string } }) {
       <img
         src={course.image}
         alt={course.title}
-        className="w-full h-64 object-cover my-6"
+        className="w-full h-64 object-cover my-6"    
       />
       <p className="text-lg">{course.description}</p>
     </div>
