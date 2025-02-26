@@ -1,6 +1,4 @@
-
-import Partner from "@/components/Partner";
-import ServicesHome from "@/components/ServicesHome";
+import OurServices from "@/components/OurServices";
 import Slide from "@/components/Slide";
 
 export default function Home() {
@@ -8,9 +6,8 @@ export default function Home() {
     <>
       <Slide />
       <div>
-        <ServicesHome />
+        <OurServices />
       </div>
-     <Partner />
     </>
   );
 }

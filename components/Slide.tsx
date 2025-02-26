@@ -35,11 +35,12 @@ const Slide = () => {
             index === currentIndex ? "opacity-100" : "opacity-0"
           }`}
         >
-          <div className="relative w-full h-screen overflow-hidden">
+          <div className="relative w-full h-[600px] overflow-hidden">
             <Image
               src={slide.src}
               alt={slide.text || "Slide image"}
-              layout="fill"
+              fill
+              priority
               objectFit="cover"
               className="opacity-60"
             />
@@ -89,7 +90,7 @@ const Slide = () => {
         <ChevronRight className="text-gray-600" />
       </button>
 
-      <div className="relative w-full">
+      <div className="relative w-full mt-[550px] md:mt-[550px]">
         <OverlayCard />
       </div>
     </section>

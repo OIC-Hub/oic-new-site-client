@@ -1,11 +1,21 @@
-import React from 'react'
-import { motion } from 'framer-motion';
-import { courses } from './Data/ServicesHomePage'
+"use client";
+import React from "react";
+import { motion } from "framer-motion";
+import { courses } from "./Data/ServicesHomePage";
+import { useRouter } from "next/navigation";
+
+type Course = {
+  title: string;
+  description: string;
+  image: string;
+  id: string;
+};
 
 const OurCourses = () => {
+  const router = useRouter();
+
   return (
     <>
-      {/* Coding Courses Section */}
       <div className="container mx-auto px-4 mt-16">
         <motion.h2
           className="text-4xl font-bold text-center text-gray-800 mb-8"
@@ -15,14 +25,13 @@ const OurCourses = () => {
         >
           Coding Courses
         </motion.h2>
-
         <motion.div
           className="grid md:grid-cols-2 lg:grid-cols-3 gap-10"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 1.2 }}
         >
-          {courses.map((course, index) => (
+          {courses.map((course: Course, index: number) => (
             <motion.div
               key={index}
               className="relative bg-white rounded-lg shadow-xl overflow-hidden group transform transition duration-500 hover:scale-105 hover:shadow-2xl"
@@ -43,7 +52,10 @@ const OurCourses = () => {
                 <p className="text-gray-600 mt-3 leading-relaxed">
                   {course.description}
                 </p>
-                <button className="mt-6 w-full py-3 text-lg font-semibold text-white bg-blue-600 border-2 border-orange-500 rounded-lg hover:bg-orange-500 hover:text-white transition-all duration-300">
+                <button
+                  className="mt-6 w-full py-3 text-lg font-semibold text-white bg-blue-600 border-2 border-orange-500 rounded-lg hover:bg-orange-500 hover:text-white transition-all duration-300"
+                  onClick={() => router.push(`/courses/${index + 1}`)}
+                >
                   Learn More
                 </button>
               </div>
@@ -53,6 +65,6 @@ const OurCourses = () => {
       </div>
     </>
   );
-}
+};
 
-export default OurCourses
+export default OurCourses;

@@ -4,7 +4,7 @@ import { SlBadge } from "react-icons/sl";
 import { PiArticleLight, PiHeadsetLight } from "react-icons/pi";
 function OverlayCard() {
   return (
-    <section className="relative z-10 px-6 md:px-16 grid sm:grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3 justify-center mx-auto mt-[680px]">
+    <section className="relative z-10 px-6 md:px-16 grid sm:grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3 justify-center mx-auto">
       {/* Learn from Industry Experts Card */}
       <div className="group  gap-6 bg-white p-6 shadow-lg rounded-lg text-left text-[#07294D] border-t-2 border-solid border-orange-500 transition-all duration-500 ease-in-out hover:shadow-xl hover:-translate-y-1 md:hover:-translate-y-1 lg:hover:-translate-y-3">
         <div>

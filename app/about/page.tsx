@@ -10,7 +10,13 @@ import React from "react";
 const page = () => {
   return (
     <>
-      <Hero />
+      <Hero
+        title="About OIC Hub"
+        description="Transforming Tech Education and Empowering Innovators Across Africa and Beyond."
+        imageSrc="/images/banners/oichubabout.jpg"
+        buttonText="Contact Us"
+        buttonLink="/contact"
+      />
       <Welcome />
       <AboutUs />
       <MissionVisionComponent />
