@@ -5,9 +5,9 @@ import { notFound } from "next/navigation";
 
 export default function CourseDetail() {
   const params = useParams(); 
-  const course = courses.find((c) => c.title === params.title);
-  console.log('The clicked course is here: ',course)
-
+  const course = courses.find((c) => c.slug === params.slug);
+  console.log('courses', course);
+  
   if (!course) {
     return notFound();
   }

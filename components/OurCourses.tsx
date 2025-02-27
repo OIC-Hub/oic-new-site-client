@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation";
 
 type Course = {
   id: string; 
+  slug: string,
   title: string;
   description: string;
   image: string;
@@ -53,7 +54,7 @@ const OurCourses = () => {
               </p>
               <button
                 className="mt-6 w-full py-3 text-lg font-semibold text-white bg-blue-600 border-2 border-orange-500 rounded-lg hover:bg-orange-500 hover:text-white transition-all duration-300"
-                onClick={() => router.push(`/courses/${course.title}`)}
+                onClick={() => router.push(`/courses/courseDetail/${course.slug}`)}
               >
                 Learn More
               </button>

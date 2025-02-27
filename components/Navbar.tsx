@@ -2,6 +2,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import Logo from "@/public/logo/logo.png";
+import { courses } from "./Data/ServicesHomePage";
 
 const Navbar: React.FC = () => {
   return (
@@ -30,27 +31,15 @@ const Navbar: React.FC = () => {
               <Link href="/courses"> Courses</Link>
             </button>
             <ul className="absolute left-0 top-full bg-white shadow-lg min-w-max w-64 mt-1 rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 ease-in-out z-50 pt-2">
-              {[
-                "Frontend Development",
-                "Backend Development",
-                "Fullstack Web Development",
-                "Data Science",
-                "AI/ML",
-                "Data Analysis",
-                "UI/UX Design",
-                "Graphics Design",
-                "National Diploma in Software Engineering",
-                "Cloud Computing",
-                "Children Coding Camp",
-              ].map((course) => (
+              {courses.map((course) => (
                 <li
-                  key={course}
+                  key={course.id}
                   className="px-4 py-3 hover:bg-gray-200 hover:text-orange-500 transition-colors duration-300"
                 >
                   <Link
-                    href={`/courses/${course.toLowerCase().replace(/ /g, "-")}`}
+                    href={`/courses/courseDetail/${course.slug}`}
                   >
-                    {course}
+                    {course.title}
                   </Link>
                 </li>
               ))}
