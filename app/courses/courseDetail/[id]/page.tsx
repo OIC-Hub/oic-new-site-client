@@ -1,8 +1,12 @@
-import { courses } from "@/Data/ServicesHomePage";
+"use client"; 
+import { courses } from "../../../../components/Data/ServicesHomePage";
+import { useParams } from "next/navigation";
 import { notFound } from "next/navigation";
 
-export default function CourseDetail({ params }: { params: { id: string } }) {
-  const course = courses.find((c) => c.id === params.id);
+export default function CourseDetail() {
+  const params = useParams(); 
+  const course = courses.find((c) => c.title === params.title);
+  console.log('The clicked course is here: ',course)
 
   if (!course) {
     return notFound();
@@ -14,7 +18,7 @@ export default function CourseDetail({ params }: { params: { id: string } }) {
       <img
         src={course.image}
         alt={course.title}
-        className="w-full h-64 object-cover my-6"    
+        className="w-full h-64 object-cover my-6"
       />
       <p className="text-lg">{course.description}</p>
     </div>
