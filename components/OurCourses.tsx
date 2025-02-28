@@ -50,7 +50,7 @@ const OurCourses = () => {
                 {course.title}
               </h3>
               <p className="text-gray-600 mt-3 leading-relaxed">
-                {course.description}
+                {course.description.slice(0, 58)}...
               </p>
               <button
                 className="mt-6 w-full py-3 text-lg font-semibold text-white bg-blue-600 border-2 border-orange-500 rounded-lg hover:bg-orange-500 hover:text-white transition-all duration-300"
