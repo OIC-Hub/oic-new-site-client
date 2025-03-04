@@ -20,12 +20,11 @@ const Navbar: React.FC = () => {
             <Link href="/about">About</Link>
           </li>
           <li className="hover:text-orange-500 transition-colors duration-300">
-            <Link href="/contact-us">Contact Us</Link>
+            <Link href="/contact">Contact Us</Link>
           </li>
           <li className="hover:text-orange-500 transition-colors duration-300">
             <Link href="/career">Career</Link>
           </li>
-
           <li className="relative group">
             <button className="hover:text-orange-500 transition-colors duration-300 px-4 py-2">
               <Link href="/courses"> Courses</Link>

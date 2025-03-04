@@ -3,7 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "../components/Navbar";
 import SocialMedia from "@/components/SocialMedia";
-
+import Footer from "@/components/Footer";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -57,7 +57,10 @@ export default function RootLayout({
       >
         <Navbar />
         {children}
-       <SocialMedia />
+        <div className="absolute z-10">
+          <SocialMedia />
+        </div>
+        <Footer />
       </body>
     </html>
   );
