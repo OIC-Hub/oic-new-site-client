@@ -3,8 +3,8 @@ import TestimonialSlider from "./TestimonialSlider";
 
 const Testimonies = () => {
   return (
-    <section className="bg-[#dededf] py-12 px-4 md:px-28">
-      <div className="max-w-6xl mx-auto text-center">
+    <section className="bg-[#dededf] py-12">
+      <div className="mx-auto container px-4 text-center">
         <h1 className="text-4xl font-bold text-gray-800 mb-8">Testimonies</h1>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="relative overflow-hidden rounded-md shadow-lg">

@@ -1,4 +1,5 @@
 import AboutUs from "@/components/AboutUs";
+import Activities from "@/components/Activities";
 import OurServices from "@/components/OurServices";
 import Slide from "@/components/Slide";
 import Testimonies from "@/components/Testimonies";
@@ -11,10 +12,8 @@ export default function Home() {
       <div className="mb-10">
         <OurServices />
       </div>
-
-      <div >
-        <Testimonies />
-      </div>
+      <Testimonies />
+      <Activities />
     </>
   );
 }
