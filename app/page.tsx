@@ -3,6 +3,7 @@ import Activities from "@/components/Activities";
 import OurServices from "@/components/OurServices";
 import Slide from "@/components/Slide";
 import Testimonies from "@/components/Testimonies";
+import Tools from "@/components/Tools";
 
 export default function Home() {
   return (
@@ -14,6 +15,7 @@ export default function Home() {
       </div>
       <Testimonies />
       <Activities />
+      <Tools />
     </>
   );
 }

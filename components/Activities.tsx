@@ -1,6 +1,6 @@
 import React from "react";
+import { ActivitiesData } from "./Data/ActivitiesData";
 
-// Define the type for an Activity item
 interface Activity {
   id: number;
   title: string;
@@ -8,8 +8,6 @@ interface Activity {
   src: string;
 }
 
-// Import the activities data
-import { ActivitiesData } from "./Data/ActivitiesData";
 
 const Activities: React.FC = () => {
   return (
@@ -23,9 +21,8 @@ const Activities: React.FC = () => {
           <div
             key={data.id}
             className={`grid grid-cols-1 md:grid-cols-2 gap-8 mb-10 items-center border-b-2
-              ${index % 2 === 0 ? "md:mx-20 lg:mx-20" : "md:mx-20 lg:mx-52"} mx-auto`}
+              ${index % 2 === 0 ? "md:mx-20" : "md:mx-52"} mx-auto`}
           >
-            {/* Image Section */}
             <div
               className={`flex justify-center ${
                 index % 2 !== 0 ? "md:order-2" : ""
@@ -34,13 +31,12 @@ const Activities: React.FC = () => {
               <img
                 src={data.src}
                 alt={data.title}
-                className="w-60 h-60 md:w-72 md:h-72 rounded-full object-cover shadow-md mb-10"
+                className="w-60 h-60 md:w-72 md:h-72 rounded-full object-cover border border-orange-500 shadow-md md:mb-10"
               />
             </div>
 
-            {/* Text Section */}
-            <div className="text-center md:text-left px-4">
-              <h2 className="text-2xl md:text-3xl font-bold mb-3">
+            <div className="text-center md:text-left px-4 mb-10 md:mb-10">
+              <h2 className="text-2xl md:text-3xl font-bold text-orange-500 mb-3">
                 {data.title}
               </h2>
               <p className="text-gray-700 text-sm md:text-base">{data.desc}</p>
