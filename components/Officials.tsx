@@ -1,6 +1,5 @@
 import React from "react";
 import { FiLinkedin, FiTwitter, FiGithub } from "react-icons/fi";
-import MariamPics from "@/public/images/teams/mariamProfilePicture.jpeg";
 import Image from "next/image";
 
 const Officials = () => {
@@ -15,18 +14,6 @@ const Officials = () => {
         linkedin: "https://linkedin.com/in/james-anderson",
         twitter: "https://twitter.com/james-anderson",
         github: "https://github.com/james-anderson",
-      },
-    },
-    {
-      image: "https://dummyjson.com/image/150",
-      name: "Mrs. Omolewu",
-      position: "Managing Director",
-      description:
-        "A visionary strategist focused on sustainability and business growth, empowering communities through leadership.",
-      socialLinks: {
-        linkedin: "https://linkedin.com/in/olivia-thompson",
-        twitter: "https://twitter.com/olivia-thompson",
-        github: "https://github.com/olivia-thompson",
       },
     },
   ];

@@ -21,7 +21,7 @@ const Activities: React.FC = () => {
           <div
             key={data.id}
             className={`grid grid-cols-1 md:grid-cols-2 gap-8 mb-10 items-center border-b-2
-              ${index % 2 === 0 ? "md:mx-20" : "md:mx-52"} mx-auto`}
+              ${index % 2 === 0 ? "md:ml-20" : "md:ml-52"} mx-auto`}
           >
             <div
               className={`flex justify-center ${
