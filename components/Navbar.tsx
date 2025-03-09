@@ -27,7 +27,7 @@ const Navbar: React.FC = () => {
           </li>
           <li className="relative group">
             <button className="hover:text-orange-500 transition-colors duration-300 px-4 py-2">
-              <Link href="/courses"> Courses</Link>
+               Courses
             </button>
             <ul className="absolute left-0 top-full bg-white shadow-lg min-w-max w-64 mt-1 rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 ease-in-out z-50 pt-2">
               {courses.map((course) => (

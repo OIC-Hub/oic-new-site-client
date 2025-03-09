@@ -1,5 +1,6 @@
 import AboutUs from "@/components/AboutUs";
 import Activities from "@/components/Activities";
+import GetStarted from "@/components/GetStarted";
 import OurServices from "@/components/OurServices";
 import Slide from "@/components/Slide";
 import Testimonies from "@/components/Testimonies";
@@ -16,6 +17,7 @@ export default function Home() {
       <Testimonies />
       <Activities />
       <Tools />
+      <GetStarted />
     </>
   );
 }

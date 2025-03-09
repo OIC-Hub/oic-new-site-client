@@ -86,14 +86,12 @@ export default function CourseDetail() {
               Course Duration & Learning Tracks
             </h1>
 
-            {/* FLEX CONTAINER */}
             <div className="flex flex-wrap justify-between gap-6">
               {course.trackData.map((data, index) => (
                 <div
                   key={index}
                   className="flex-1 min-w-full md:min-w-[48%] lg:min-w-[32%] bg-white shadow-xl p-6 rounded-lg transition-transform transform hover:scale-105 border-t-4 border-orange-500"
                 >
-                  {/* Track 1 */}
                   <div className="flex items-center space-x-4">
                     <FaClock className="text-orange-500 text-2xl" />
                     <h2 className="text-lg font-bold text-gray-800">
@@ -101,24 +99,6 @@ export default function CourseDetail() {
                     </h2>
                   </div>
                   <p className="text-gray-600 mt-2">{data.word1}</p>
-
-                  {/* Track 2 */}
-                  <div className="flex items-center space-x-4 mt-4">
-                    <FaBookOpen className="text-[#3527b1] text-2xl" />
-                    <h2 className="text-lg font-bold text-gray-800">
-                      {data.track2}
-                    </h2>
-                  </div>
-                  <p className="text-gray-600 mt-2">{data.word2}</p>
-
-                  {/* Track 3 */}
-                  <div className="flex items-center space-x-4 mt-4">
-                    <FaGraduationCap className="text-orange-500 text-2xl" />
-                    <h2 className="text-lg font-bold text-gray-800">
-                      {data.track3}
-                    </h2>
-                  </div>
-                  <p className="text-gray-600 mt-2">{data.word3}</p>
                 </div>
               ))}
             </div>

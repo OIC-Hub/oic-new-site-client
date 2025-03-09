@@ -1,5 +1,6 @@
 import AboutUs from "@/components/AboutUs";
 import Faq from "@/components/Faq";
+import GetStarted from "@/components/GetStarted";
 import Hero from "@/components/Hero";
 import MissionVisionComponent from "@/components/MissionVisionComponent";
 import Officials from "@/components/Officials";
@@ -23,6 +24,7 @@ const page = () => {
       <Officials />
       <OurTeams />
       <Faq />
+      <GetStarted />
     </>
   );
 };
