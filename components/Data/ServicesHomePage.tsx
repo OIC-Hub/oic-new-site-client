@@ -115,7 +115,8 @@ Developers looking to upskill with modern frontend frameworks.
   {
     id: "2",
     slug: "Backend-Development",
-    title: "Backend Development Course – Master Server-Side Development",
+    title: "Backend Development Course",
+    subtopic: "Master Server-Side Development",
     description:
       "The Backend Development Course at OIC Hub is designed to equip students with the skills needed to develop robust, scalable, and secure web applications. In this comprehensive 3-month program, students will master server-side programming, databases, and API development using modern backend technologies.",
     image: "/images/courses/backend.jpg",
@@ -896,73 +897,53 @@ Tech enthusiasts who want to learn how to create user-centered designs.`,
     id: "8",
     slug: "Graphics-Design",
     title: "Graphics Design",
-    subtopic:
-      "Master Photoshop in 2 Months",
-    description:
-      `The Graphic Design Course at OIC Hub is an intensive 2-month program designed to equip you with professional design skills using Adobe Photoshop. Whether you're a beginner or looking to improve your creative abilities, this course will teach you branding, digital illustrations, social media design, and photo editing to help you start a career in graphic design.`,
+    subtopic: "Master Photoshop in 2 Months",
+    description: `The Graphic Design Course at OIC Hub is an intensive 2-month program designed to equip you with professional design skills using Adobe Photoshop. Whether you're a beginner or looking to improve your creative abilities, this course will teach you branding, digital illustrations, social media design, and photo editing to help you start a career in graphic design.`,
     image: "/images/courses/uiux.jpg",
     whatYouWillLearn: [
       {
         supIcon: <FaStar />,
         subIcon: <FaO />,
-        heading: "PHP & Laravel / Node.js & Express.js / Python & Django",
-        desc: "master server-side programming.",
+        heading:
+          " Introduction to Graphic Design - Understanding Design Principles",
+        desc: "Learn color theory, typography, composition, and layout. Adobe Photoshop Fundamentals – Master Photoshop’s interface, tools, layers, and shortcuts",
       },
       {
         supIcon: <FaStar />,
         subIcon: <FaI />,
-        heading: "MySQL & MariaDB",
-        desc: "Learn how to structure and manage relational databases.",
+        heading:
+          " Image Editing & Retouching - Photo Manipulation & Enhancements",
+        desc: "Remove backgrounds, color correct, and retouch images. Layer Masking & Blending Techniques – Create seamless image compositions.",
       },
       {
         supIcon: <FaStar />,
         subIcon: <FaC />,
-        heading: "MongoDB",
-        desc: " Understand NoSQL database concepts and implementation.",
+        heading: "Branding & Marketing Design Logo Design & Branding",
+        desc: "Create professional logos and visual brand identities. Business Cards & Flyers – Design marketing materials for businesses. Social Media Graphics – Develop Instagram posts, Facebook ads, and YouTube thumbnails.",
       },
       {
         supIcon: <FaStar />,
         subIcon: <FaH />,
-        heading: "SQL",
-        desc: " Write optimized database queries for efficient data management.",
-      },
-      {
-        supIcon: <FaStar />,
-        subIcon: <FaU />,
-        heading: "Git & GitHub",
-        desc: "Use version control for collaborative software development.",
-      },
-      {
-        supIcon: <FaStar />,
-        subIcon: <FaB />,
-        heading: "Building RESTful APIs",
-        desc: "Develop APIs for seamless web and mobile integrations.",
+        heading: " Advanced Photoshop Techniques Photo Effects & Filters ",
+        desc: "Apply gradients, textures, and lighting effects. Typography & Text Effects – Design eye-catching posters and banners. Mockups & Presentation Designs – Create professional project mockups.",
       },
     ],
     trackData: [
       {
-        track1: "3-Month Track",
-        word1:
-          "A structured program covering everything from backend fundamentals to advanced development.",
+        track1: "2-Month Track",
+        word1: "Hands-on learning with real-world graphic design projects.",
       },
     ],
     faqs: [
       {
         question: "Who is this course for?",
         answer: `This course is ideal for:
-      Beginners who want to start a career in backend development.
-      Frontend developers looking to become full-stack developers.
-      Software engineers who want to expand their backend knowledge.`,
-      },
-      {
-        question: "Do I need prior coding experience?",
-        answer:
-          "Frontend development knowledge is required. We start with foundational concepts and progress to advanced topics.",
+      Beginners who want to start a career in Design`,
       },
       {
         question: "Will I work on real-world projects?",
         answer:
-          "Yes! You will develop and deploy real backend applications to build a strong portfolio.",
+          "Yes! You will design real graphics to build a strong portfolio.",
       },
       {
         question: "Will I receive a certificate?",
@@ -977,26 +958,16 @@ Tech enthusiasts who want to learn how to create user-centered designs.`,
     ],
     whyChooseOIC: [
       {
-        title: "Practical, Hands-on Learning",
-        detail: " Build real-world backend projects.",
+        title: " Expert-Led Training",
+        detail: "Learn from industry professionals.",
       },
       {
-        title: " Expert Mentorship",
-        detail:
-          " Learn from experienced backend developers. Get help with job placements and freelancing opportunities.",
+        title: " Hands-On Projects",
+        detail: "Create real-world designs for your portfolio.",
       },
       {
-        title: "Certificate of Completion",
-        detail: " Showcase your skills to potential employers.",
-      },
-      {
-        title: "Industry-Standard Tech Stacks",
-        detail: " Master in-demand backend frameworks.",
-      },
-      {
-        title: "Career Support, Freelancing Guidance & Mentorship",
-        detail:
-          " Strengthen your job applications. Get guidance on job applications and freelancing.",
+        title: "Career Support & Certification",
+        detail: " Get a recognized Graphic Design Certificate.",
       },
     ],
   },
@@ -1272,73 +1243,75 @@ Developers & DevOps Engineers interested in cloud-based application deployment.`
     id: "11",
     slug: "Children-Coding-Camp",
     title: "Children Coding Camp",
+    image: "/images/courses/children-camp.jpg",
     subtopic:
       "This course covers essential frontend technologies and tools, including:",
-    description:
-      "Fun and interactive coding lessons for kids.       Lorem ipsum, dolor sit amet consectetur adipisicing elit. Modi reiciendis impedit ullam tenetur necessitatibus, obcaecati maiores placeat accusantium voluptates. Sapiente assumenda labore earum sit corporis at autem qui numquam magnam!       Lorem ipsum, dolor sit amet consectetur adipisicing elit. Modi reiciendis impedit ullam tenetur necessitatibus, obcaecati maiores placeat accusantium voluptates. Sapiente assumenda labore earum sit corporis at autem qui numquam magnam!",
-    image: "/images/courses/children-camp.jpg",
+    description: `The Children’s Coding Camp at OIC Hub is an exciting, hands-on program designed for kids and teens (ages 7 to 18) to learn coding, robotics, web development, and graphic design in a fun and interactive way.
+ Flexible Learning Options: 
+✔ School Holidays Run during the Easter and December holidays and summer from July to September.
+✔ Weekend Classes Available – Perfect for kids balancing school and coding.
+✔ Choice-Based Learning – Children can select one course based on their interests and prior skills.`,
     whatYouWillLearn: [
       {
         supIcon: <FaStar />,
         subIcon: <FaO />,
-        heading: "PHP & Laravel / Node.js & Express.js / Python & Django",
-        desc: "master server-side programming.",
+        heading: " Python Programming for Kids",
+        desc: `
+ Learn coding fundamentals with Python.
+ Work on fun projects like software, game development & automation.
+ Build problem-solving and logical thinking skills.`,
       },
       {
         supIcon: <FaStar />,
         subIcon: <FaI />,
-        heading: "MySQL & MariaDB",
-        desc: "Learn how to structure and manage relational databases.",
+        heading: " Scratch Coding for Beginners",
+        desc: `
+ Create interactive animations, games, and stories.
+ Learn programming through drag-and-drop coding.
+ Develop creativity and computational thinking.`,
       },
       {
         supIcon: <FaStar />,
         subIcon: <FaC />,
-        heading: "MongoDB",
-        desc: " Understand NoSQL database concepts and implementation.",
+        heading: "Web Development for Kids",
+        desc: ` 
+Learn HTML, CSS, and JavaScript to create websites.
+ Build fun, interactive web projects.
+ Understand the basics of UI/UX design.`,
       },
       {
         supIcon: <FaStar />,
         subIcon: <FaH />,
-        heading: "SQL",
-        desc: " Write optimized database queries for efficient data management.",
-      },
-      {
-        supIcon: <FaStar />,
-        subIcon: <FaU />,
-        heading: "Git & GitHub",
-        desc: "Use version control for collaborative software development.",
-      },
-      {
-        supIcon: <FaStar />,
-        subIcon: <FaB />,
-        heading: "Building RESTful APIs",
-        desc: "Develop APIs for seamless web and mobile integrations.",
+        heading: " Graphic Design for Kids",
+        desc: `
+ Learn to design using Adobe Photoshop & Canva.
+ Create logos, posters, and social media graphics.
+ Develop artistic and creative skills.`,
       },
     ],
     trackData: [
       {
-        track1: "3-Month Track",
-        word1:
-          "A structured program covering everything from backend fundamentals to advanced development.",
+        track1: "Program Schedule & Enrollment",
+        word1: ` School Holidays & Summer Camp .
+ Evening Weekend Available for students during the school term.
+Enroll Now | 📞 Contact Us: 08102519926 or info@oichub.org`,
       },
     ],
     faqs: [
       {
         question: "Who is this course for?",
-        answer: `This course is ideal for:
-      Beginners who want to start a career in backend development.
-      Frontend developers looking to become full-stack developers.
-      Software engineers who want to expand their backend knowledge.`,
+        answer: `Beginners & Young Tech Enthusiasts – No prior experience needed!
+ Kids & Teens (Ages 7 – 18) – Courses are structured for different age groups.
+Students Interested in STEM & Creativity – Ideal for those curious about technology and design.`,
       },
       {
         question: "Do I need prior coding experience?",
-        answer:
-          "Frontend development knowledge is required. We start with foundational concepts and progress to advanced topics.",
+        answer: "No prior experience is required",
       },
       {
         question: "Will I work on real-world projects?",
         answer:
-          "Yes! You will develop and deploy real backend applications to build a strong portfolio.",
+          "Yes! You will develop and deploy real applications to build a strong portfolio.",
       },
       {
         question: "Will I receive a certificate?",
@@ -1353,26 +1326,20 @@ Developers & DevOps Engineers interested in cloud-based application deployment.`
     ],
     whyChooseOIC: [
       {
-        title: "Practical, Hands-on Learning",
-        detail: " Build real-world backend projects.",
+        title: " Fun & Interactive Learning",
+        detail: " Hands-on projects and games.",
       },
       {
-        title: " Expert Mentorship",
-        detail:
-          " Learn from experienced backend developers. Get help with job placements and freelancing opportunities.",
+        title: " Experienced Instructors",
+        detail: " Learn from experts in coding and design.",
       },
       {
-        title: "Certificate of Completion",
-        detail: " Showcase your skills to potential employers.",
+        title: "Certification & Portfolio Building",
+        detail: " Kids leave with a certificate and projects to showcase.",
       },
       {
-        title: "Industry-Standard Tech Stacks",
-        detail: " Master in-demand backend frameworks.",
-      },
-      {
-        title: "Career Support, Freelancing Guidance & Mentorship",
-        detail:
-          " Strengthen your job applications. Get guidance on job applications and freelancing.",
+        title: "  Future-Ready Skills",
+        detail: " Prepares kids for a tech-driven world.",
       },
     ],
   },
