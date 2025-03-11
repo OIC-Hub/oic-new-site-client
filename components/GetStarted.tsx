@@ -3,11 +3,10 @@ import React from 'react'
 const GetStarted = () => {
   return (
     <>
-      <div className="relative bg-gradient-to-b from-[#3527b1] to-[#271c74] text-white py-12 px-6 text-center mx-3 mb-10">
+      <div className="relative bg-gradient-to-b from-[#3527b1] to-[#271c74] text-white py-12 px-6 text-center rounded-lg">
         <h1 className="text-4xl font-extrabold mb-4">Get Started Today!</h1>
         <p className="text-lg max-w-2xl mx-auto">
-          Take the first step towards becoming a professional front-end
-          developer. Whether you're a beginner or looking to refine your skills,
+          Take the first step towards becoming a professional tech expert. Whether you're a beginner or looking to refine your skills,
           OIC Hub's industry-focused training will help you succeed.
         </p>
 

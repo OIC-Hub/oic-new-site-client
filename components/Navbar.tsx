@@ -47,9 +47,7 @@ const Navbar: React.FC = () => {
 
           <li className="relative group ml-4 md:ml-0">
             <button className="hover:text-orange-500 transition-colors duration-300 py-2">
-              <Link href='/services'>
-              Our Services
-              </Link>
+             Our Services
             </button>
             <ul className="absolute left-0 top-full bg-white shadow-lg min-w-max w-48 mt-1 rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 ease-in-out z-50 pt-2">
               {["Coding School", "Software Development & IT Consulting"].map(
@@ -59,9 +57,7 @@ const Navbar: React.FC = () => {
                     className="px-4 py-3 hover:bg-gray-200 hover:text-orange-500 transition-colors duration-300"
                   >
                     <Link
-                      href={`/services/${service
-                        .toLowerCase()
-                        .replace(/ /g, "-")}`}
+                      href={`/services/${service}`}
                     >
                       {service}
                     </Link>
@@ -72,7 +68,7 @@ const Navbar: React.FC = () => {
           </li>
 
           <li className="hover:text-orange-500 transition-colors duration-300">
-            <Link href="/hire-us">Hire Us</Link>
+            <Link href="/hire">Hire Us</Link>
           </li>
         </ul>
       </div>

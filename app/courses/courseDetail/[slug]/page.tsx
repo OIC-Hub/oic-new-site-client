@@ -3,7 +3,7 @@ import GetStarted from "@/components/GetStarted";
 import { courses } from "../../../../components/Data/ServicesHomePage";
 import { useParams, notFound } from "next/navigation";
 import { useState } from "react";
-import { FaClock, FaBookOpen, FaGraduationCap } from "react-icons/fa";
+import { FaClock } from "react-icons/fa";
 import { FaCheck } from "react-icons/fa6";
 
 export default function CourseDetail() {
@@ -54,19 +54,15 @@ export default function CourseDetail() {
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {course.whatYouWillLearn.map((learn, index) => (
                   <div key={index} className="flex items-start space-x-4 p-6">
-                    {/* Icon Container */}
                     <div className="relative">
-                      {/* Subscript Icon */}
                       <div className="relative bg-orange-500 text-white p-3 rounded-full">
                         {learn.subIcon}
                       </div>
-                      {/* Superscript Icon */}
                       <div className="absolute -top-2 -right-2 bg-[#3527b1] text-white p-1 rounded-full">
                         {learn.supIcon}
                       </div>
                     </div>
 
-                    {/* Text Content */}
                     <div>
                       <h2 className="text-lg font-semibold text-gray-900">
                         {learn.heading}
@@ -115,7 +111,6 @@ export default function CourseDetail() {
                   key={index}
                   className="flex-1 min-w-full md:min-w-[48%] lg:min-w-[32%] bg-white shadow-xl p-6 rounded-lg transition-transform transform hover:scale-105 border-t-4 border-orange-500"
                 >
-                  {/* Track 1 */}
                   <div className="flex items-center space-x-4">
                     <FaCheck className="text-[#3527b1] text-2xl" />
                     <h2 className="text-lg font-bold text-gray-800">
