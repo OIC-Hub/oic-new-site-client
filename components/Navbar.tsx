@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import Logo from "@/public/logo/logo.png";
 import { courses } from "./Data/ServicesHomePage";
+import { servicesData } from "./Data/Services";
 
 const Navbar: React.FC = () => {
   return (
@@ -50,16 +51,16 @@ const Navbar: React.FC = () => {
              Our Services
             </button>
             <ul className="absolute left-0 top-full bg-white shadow-lg min-w-max w-48 mt-1 rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 ease-in-out z-50 pt-2">
-              {["Coding School", "Software Development & IT Consulting"].map(
-                (service) => (
+              {servicesData.map(
+                (service,index) => (
                   <li
-                    key={service}
+                    key={index}
                     className="px-4 py-3 hover:bg-gray-200 hover:text-orange-500 transition-colors duration-300"
                   >
                     <Link
-                      href={`/services/${service}`}
+                      href={`/services/${service.slug}`}
                     >
-                      {service}
+                      {service.title}
                     </Link>
                   </li>
                 )

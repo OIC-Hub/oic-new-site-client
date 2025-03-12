@@ -1,10 +1,13 @@
-import OurCourses from '@/components/OurCourses'
+import Services from '@/components/Services'
 import React from 'react'
 
 const page = () => {
   return (
     <>
-    <OurCourses />
+    <div className='my-10'>
+    <Services />
+
+    </div>
     
     </>
   )

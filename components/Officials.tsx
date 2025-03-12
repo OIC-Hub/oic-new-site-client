@@ -3,70 +3,79 @@ import { FiLinkedin, FiTwitter, FiGithub } from "react-icons/fi";
 import Image from "next/image";
 
 const Officials = () => {
-  const directors = [
-    {
-      image: "https://dummyjson.com/image/150",
-      name: "Mr. Sunday Omolewu Opeyemi",
-      position: "Executive Director",
-      description:
-        "An innovative leader dedicated to driving impactful change through sustainable initiatives and cutting-edge technology.",
-      socialLinks: {
-        linkedin: "https://linkedin.com/in/james-anderson",
-        twitter: "https://twitter.com/james-anderson",
-        github: "https://github.com/james-anderson",
-      },
+  const director = {
+    image: "https://dummyjson.com/image/300",
+    name: "Mr. Sunday Omolewu Opeyemi",
+    position: "Executive Director",
+    description:
+      "An innovative leader dedicated to driving impactful change through sustainable initiatives and cutting-edge technology.",
+    socialLinks: {
+      linkedin: "https://linkedin.com/in/james-anderson",
+      twitter: "https://twitter.com/james-anderson",
+      github: "https://github.com/james-anderson",
     },
-  ];
+    meetingLink: "https://calendly.com/your-meeting-link",
+  };
+
   return (
-    <>
-      <div className="p-10 bg-gray-200 text-black ">
-        <h1 className="text-4xl font-bold text-center text-gray-900 mb-10">
-          Meet Our Administrators
-        </h1>
+    <div className="py-16 px-6 bg-gray-100 relative">
+      <div className="absolute inset-0 bg-[url('https://source.unsplash.com/1600x900/?business,office')] bg-cover bg-center opacity-10"></div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          {directors.map((director, index) => (
-            <div
-              key={index}
-              className="bg-white shadow-lg rounded-lg p-6 flex flex-col items-center text-center transition-all duration-300 transform hover:scale-105 hover:shadow-orange-500/50"
-            >
-              <Image
-                src={director.image}
-                alt={director.name}
-                width={150}
-                height={150}
-                className="w-36 h-36 rounded-full mb-4 object-cover border p-1 border-orange-600 dark:border-orange-600 shadow-md"
-              />
-              <h2 className="text-xl font-semibold text-gray-900">
-                {director.name}
-              </h2>
-              <p className="text-gray-500 font-medium">
-                {director.position}
-              </p>
-              <p className="text-gray-600 text-sm mt-2 leading-relaxed">
-                {director.description}
-              </p>
+      <h1 className="text-4xl font-extrabold text-center text-gray-900 mb-12 relative z-10">
+        Meet Our Administrator
+      </h1>
 
-              <div className="flex space-x-4 mt-4">
-                {Object.entries(director.socialLinks).map(([platform, url]) => (
-                  <a
-                    key={platform}
-                    href={url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-gray-700 text-xl transition-transform transform hover:scale-110 hover:text-orange-500"
-                  >
-                    {platform === "linkedin" && <FiLinkedin />}
-                    {platform === "twitter" && <FiTwitter />}
-                    {platform === "github" && <FiGithub />}
-                  </a>
-                ))}
-              </div>
-            </div>
-          ))}
+      <div className="flex flex-col md:flex-row items-center justify-between max-w-6xl mx-auto bg-white shadow-lg rounded-xl overflow-hidden relative z-10">
+        {/* Left Section (Text & Social Links) */}
+        <div className="p-8 flex-1">
+          <h2 className="text-3xl font-bold text-gray-900">{director.name}</h2>
+          <p className="text-orange-600 font-medium text-lg mt-1">
+            {director.position}
+          </p>
+          <p className="text-gray-600 text-lg mt-4 leading-relaxed">
+            {director.description}
+          </p>
+
+          {/* Social Media Icons */}
+          <div className="flex space-x-6 mt-6">
+            {Object.entries(director.socialLinks).map(([platform, url]) => (
+              <a
+                key={platform}
+                href={url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-gray-700 text-2xl transition-transform transform hover:scale-110 hover:text-orange-500"
+              >
+                {platform === "linkedin" && <FiLinkedin />}
+                {platform === "twitter" && <FiTwitter />}
+                {platform === "github" && <FiGithub />}
+              </a>
+            ))}
+          </div>
+
+          {/* Schedule a Meeting Button */}
+          <a
+            href={director.meetingLink}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block mt-6 px-6 py-3 bg-orange-600 text-white font-medium text-lg rounded-lg shadow-md hover:bg-orange-700 transition duration-300"
+          >
+            Schedule a Meeting
+          </a>
+        </div>
+
+        {/* Right Section (Square Image) */}
+        <div className="w-full md:w-96 h-96 relative">
+          <Image
+            src={director.image}
+            alt={director.name}
+            layout="fill"
+            objectFit="cover"
+            className="rounded-xl shadow-lg"
+          />
         </div>
       </div>
-    </>
+    </div>
   );
 };
 
