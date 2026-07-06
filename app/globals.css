@@ -1,3 +1,162 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+:root {
+  --background: #f5f7ff;
+  --foreground: #111827;
+  --color-brand-primary: #2e3192;
+  --color-brand-primary-deep: #07294d;
+  --color-brand-accent: #ed7123;
+  --color-brand-border: #d8def4;
+  --color-brand-surface: #ffffff;
+  --color-brand-muted: #eef2ff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  font-family:
+    "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(46, 49, 146, 0.08), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(237, 113, 35, 0.08), transparent 25%),
+    linear-gradient(180deg, #ffffff 0%, var(--background) 55%, #fffaf6 100%);
+  color: var(--foreground);
+}
+
+a {
+  color: inherit;
+}
+
+@layer base {
+  * {
+    @apply border-brand-border;
+  }
+}
+
+@layer components {
+  .site-shell {
+    @apply min-h-screen;
+  }
+
+  .site-main {
+    @apply pt-20;
+  }
+
+  .site-container {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .page-section {
+    @apply py-14 sm:py-16;
+  }
+
+  .section-card {
+    @apply rounded-3xl border border-brand-border bg-white/95 shadow-brand-sm;
+  }
+
+  .section-shell {
+    @apply relative overflow-hidden rounded-[2rem] border border-brand-border bg-white shadow-brand-sm;
+  }
+
+  .section-shell::before {
+    background:
+      radial-gradient(circle at top left, rgba(46, 49, 146, 0.08), transparent 32%),
+      radial-gradient(circle at bottom right, rgba(237, 113, 35, 0.12), transparent 28%);
+    content: "";
+    inset: 0;
+    pointer-events: none;
+    position: absolute;
+  }
+
+  .surface-muted {
+    @apply rounded-3xl border border-brand-border bg-brand-muted/60;
+  }
+
+  .feature-pill {
+    @apply inline-flex items-center rounded-full border border-brand-border bg-white/80 px-3 py-1 text-xs font-medium text-slate-700;
+  }
+
+  .signal-card {
+    @apply rounded-[1.75rem] border border-white/15 bg-white/10 p-6 text-white shadow-brand-sm backdrop-blur;
+  }
+
+  .split-card {
+    @apply relative overflow-hidden rounded-[1.75rem] border border-brand-border p-6 shadow-brand-sm transition duration-300 hover:-translate-y-1 hover:shadow-brand-lg;
+  }
+
+  .card-grid {
+    @apply grid gap-4 md:grid-cols-2 xl:grid-cols-3;
+  }
+
+  .hover-lift {
+    @apply transition duration-300 hover:-translate-y-1 hover:shadow-brand-lg;
+  }
+
+  .reveal {
+    animation: reveal-up 0.7s ease-out both;
+  }
+
+  .reveal-delay-1 {
+    animation-delay: 0.08s;
+  }
+
+  .reveal-delay-2 {
+    animation-delay: 0.16s;
+  }
+
+  .reveal-delay-3 {
+    animation-delay: 0.24s;
+  }
+
+  .reveal-delay-4 {
+    animation-delay: 0.32s;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center rounded-full border border-brand-border bg-white px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-brand-primary;
+  }
+
+  .button-primary {
+    @apply inline-flex items-center justify-center rounded-full bg-brand-primary px-5 py-3 text-sm font-semibold text-white transition hover:bg-brand-primary-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-accent;
+  }
+
+  .button-secondary {
+    @apply inline-flex items-center justify-center rounded-full border border-brand-border bg-white px-5 py-3 text-sm font-semibold text-brand-primary transition hover:border-brand-primary hover:text-brand-primary-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-accent;
+  }
+
+  .skip-link {
+    @apply sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-brand-primary focus:px-4 focus:py-2 focus:text-white;
+  }
+}
+
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

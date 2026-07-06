@@ -1,47 +1,10 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import Navbar from "../components/Navbar";
+import { SiteFooter } from "@/components/layout/site-footer";
+import { SiteHeader } from "@/components/layout/site-header";
+import { rootMetadata } from "@/config/seo";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
-export const metadata: Metadata = {
-  title:
-    "Home::OIC Hub is the best IT/information technology and programming/coding training company/school in Osogbo, Osun State, Nigeria| web design, mobile app, ICT training, IT company, information technology, coding training school, computer programming school, web development, data science, website design, Artificial intelligence (AI), best coding school",
-  description:
-    "OIC Hub is the best IT/information technology and programming/coding training company/school in Osogbo, Osun State, Nigeria| web design, mobile app, ICT training, IT company, information technology, coding training school, computer programming school, web development, data science, website design, Artificial intelligence (AI), best coding school",
-  icons: {
-    icon: "/logo.png",
-    shortcut: "/logo.png",
-    apple: "/logo.png",
-  },
-  robots: "index, follow",
-  keywords:
-    "OIC Hub is the best IT/information technology and programming/coding training company, school in Osogbo, Osun State, Nigeria| web design, mobile app, ICT training, IT company, information technology, coding training school, computer programming school, web development, data science, website design, Artificial intelligence (AI), best coding school",
-  openGraph: {
-    title:
-      "Home::OIC Hub is the best IT/information technology and programming/coding training company/school in Osogbo, Osun State, Nigeria| web design, mobile app, ICT training, IT company, information technology, coding training school, computer programming school, web development, data science, website design, Artificial intelligence (AI), best coding school",
-    description:
-      "OIC Hub is the best IT/information technology and programming/coding training company/school in Osogbo, Osun State, Nigeria|web design, mobile app, ICT training, IT company, information technology, coding training school, computer programming school, web development, data science, website design, Artificial intelligence (AI), best coding school",
-    images: [
-      {
-        url: "/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "OIC Hub is the best IT/information technology and programming/coding training company/school in Osogbo",
-      },
-    ],
-    type: "website",
-  },
-};
+export const metadata: Metadata = rootMetadata;
 
 export default function RootLayout({
   children,
@@ -50,11 +13,17 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        <Navbar />
-        {children}
+      <body className="antialiased">
+        <a className="skip-link" href="#main-content">
+          Skip to content
+        </a>
+        <div className="site-shell">
+          <SiteHeader />
+          <main id="main-content" className="site-main">
+            {children}
+          </main>
+          <SiteFooter />
+        </div>
       </body>
     </html>
   );
